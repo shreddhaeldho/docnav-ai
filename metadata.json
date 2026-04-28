@@ -1,0 +1,6 @@
+{
+  "name": "DocNav AI",
+  "description": "An AI-powered symptom-to-doctor navigator that suggests specialists and nearby clinics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Analysis", "Geo-location"]
+}
